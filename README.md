@@ -51,6 +51,23 @@ Used an Ubuntu control node to automate configuration across four managed Linux 
 
 **Technologies:** Ansible, AWS EC2, Linux, Ubuntu, CentOS, YAML, SSH
 
+### 3. Dockerized Full-Stack Application Deployment
+
+**Repository:** [dockerized-todo-app](https://github.com/Stevo0o0/dockerized-todo-app)
+
+Containerized and deployed a full-stack Todo application using Docker and Docker Compose. Implemented separate containers for a React frontend, Node.js/Express backend, and MySQL database. Configured Nginx as a reverse proxy and used Docker named volumes for persistent database storage. Deployed the application on AWS EC2.
+
+**What this demonstrates**
+- Writing Dockerfiles for frontend and backend applications
+- Building optimized frontend images using multi-stage builds
+- Orchestrating multi-container applications with Docker Compose
+- Configuring container networking and service discovery
+- Using Nginx as a reverse proxy
+- Managing persistent database storage with Docker volumes
+- Deploying containerized applications on AWS EC2
+
+**Technologies:** Docker, Docker Compose, Nginx, Node.js, React, MySQL, AWS EC2, Linux
+
 ## Additional Areas of Practice
 
 - CI/CD pipeline development with GitHub Actions and Jenkins
